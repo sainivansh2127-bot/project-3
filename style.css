@@ -1,0 +1,394 @@
+/* Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #0f172a;
+
+    color: white;
+
+    min-height: 100vh;
+
+}
+
+
+/* Main Section */
+
+.pricing-section {
+
+    padding: 70px 8%;
+
+}
+
+
+/* Heading */
+
+.heading {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+}
+
+.heading h1 {
+
+    font-size: 40px;
+
+    color: #38bdf8;
+
+    margin-bottom: 12px;
+
+}
+
+.heading p {
+
+    color: #cbd5e1;
+
+    font-size: 17px;
+
+}
+
+
+/* Toggle Buttons */
+
+.billing-toggle {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-bottom: 50px;
+
+}
+
+.billing-toggle button {
+
+    padding: 12px 25px;
+
+    border: 1px solid #38bdf8;
+
+    background: transparent;
+
+    color: white;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+}
+
+.billing-toggle button.active {
+
+    background: #38bdf8;
+
+    color: #0f172a;
+
+}
+
+
+/* Pricing Cards Container */
+
+.pricing-container {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+
+    align-items: center;
+
+}
+
+
+/* Individual Card */
+
+.card {
+
+    background: #1e293b;
+
+    padding: 35px 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    position: relative;
+
+    border: 1px solid #334155;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+/* Hover Effect */
+
+.card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 16px 32px rgba(15, 23, 42, 0.5);
+
+}
+
+
+/* Popular Card */
+
+.popular {
+
+    border: 2px solid #38bdf8;
+
+    transform: scale(1.04);
+
+}
+
+.popular:hover {
+
+    transform: scale(1.04) translateY(-6px);
+
+}
+
+
+/* Badge */
+
+.badge {
+
+    position: absolute;
+
+    top: -15px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: #38bdf8;
+
+    color: #0f172a;
+
+    padding: 7px 18px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+
+}
+
+.badge.best {
+
+    background: #22c55e;
+
+    color: #052e16;
+
+}
+
+
+/* Card Heading */
+
+.card h2 {
+
+    font-size: 26px;
+
+    margin-bottom: 10px;
+
+    color: #38bdf8;
+
+}
+
+.description {
+
+    color: #cbd5e1;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* Price */
+
+.price {
+
+    margin-bottom: 25px;
+
+}
+
+.currency {
+
+    font-size: 22px;
+
+}
+
+.amount {
+
+    font-size: 40px;
+
+    font-weight: bold;
+
+    color: #38bdf8;
+
+}
+
+.unit {
+
+    display: block;
+
+    color: #94a3b8;
+
+    margin-top: 5px;
+
+}
+
+
+/* Features */
+
+.card ul {
+
+    list-style: none;
+
+    text-align: left;
+
+    margin-bottom: 30px;
+
+}
+
+.card ul li {
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #334155;
+
+    color: #cbd5e1;
+
+}
+
+
+/* Choose Button */
+
+.choose-btn {
+
+    width: 100%;
+
+    padding: 13px;
+
+    background: #38bdf8;
+
+    color: #0f172a;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+.choose-btn:hover {
+
+    background: #7dd3fc;
+
+}
+
+
+/* Visible Keyboard Focus */
+
+button:focus-visible {
+
+    outline: 3px solid white;
+
+    outline-offset: 4px;
+
+}
+
+
+/* Footer */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    color: #94a3b8;
+
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+
+    .pricing-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .popular {
+
+        order: -1;
+
+    }
+
+    .popular,
+    .popular:hover {
+
+        transform: none;
+
+    }
+
+    .pricing-section {
+
+        padding: 50px 7%;
+
+    }
+
+}
+
+
+/* Reduced Motion Support */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .card {
+
+        transition: none;
+
+    }
+
+    .card:hover {
+
+        transform: none;
+
+    }
+
+    .popular:hover {
+
+        transform: none;
+
+    }
+
+}
